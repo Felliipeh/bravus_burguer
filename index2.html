@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bravu's Hamburgueria - Links</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { 
+            background-color: #0c0c0e; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+        }
+        
+        /* Botão de Destaque Principal - Premium Total Black/White Contrast */
+        .btn-primary-menu {
+            background: linear-gradient(135deg, #ffffff 0%, #f4f4f5 100%);
+            transition: all 0.2s ease-in-out;
+        }
+
+        .btn-primary-menu:hover {
+            opacity: 0.95;
+            transform: translateY(-1px);
+        }
+
+        .btn-primary-menu:active {
+            transform: scale(0.99);
+        }
+
+        /* Botões de Apoio Dark Premium (Glassmorphism sutil) */
+        .btn-secondary {
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(8px);
+            transition: all 0.2s ease-in-out;
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.12);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary:active {
+            transform: scale(0.99);
+        }
+
+        /* Sombras cirúrgicas para o Dark Mode */
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .desktop-card-shadow {
+            box-shadow: 0 25px 65px rgba(0, 0, 0, 0.65);
+        }
+
+        .logo-shadow {
+            box-shadow: 0 12px 40px rgba(255, 255, 255, 0.03);
+        }
+    </style>
+</head>
+<body class="antialiased text-zinc-300 min-h-screen flex flex-col justify-between relative">
+
+    <div class="absolute top-4 right-4 z-50">
+        <button onclick="navigator.share({title: 'Bravu\'s Hamburgueria', url: window.location.href})" class="w-10 h-10 bg-zinc-900 border border-zinc-800 rounded-full flex items-center justify-center text-zinc-100 shadow-lg hover:bg-zinc-800 transition-colors" title="Compartilhar">
+            <i class="fas fa-share-alt text-sm"></i>
+        </button>
+    </div>
+
+    <!-- VERSÃO MOBILE -->
+    <div class="block md:hidden w-full">
+        <div class="w-full pt-14 flex justify-center">
+            <div class="w-32 h-32 bg-white rounded-full p-1.5 logo-shadow border border-zinc-900 flex items-center justify-center overflow-hidden">
+                <img src="/logo.png" alt="Logo Bravu's Hamburgueria" class="w-full h-full object-contain">
+            </div>
+        </div>
+
+        <main class="mt-6 px-6 max-w-sm mx-auto text-center">
+            <h1 class="text-2xl font-black text-white tracking-tight">Bravu's Hamburgueria</h1>
+            <p class="text-xs font-bold text-zinc-400 mt-1.5 tracking-wider uppercase flex justify-center items-center gap-1.5">
+                🔥 O melhor Burguer da Região
+            </p>
+            
+            <!-- Aviso de Folga Mobile -->
+            <p class="text-[10px] font-semibold text-amber-500/90 mt-2 uppercase tracking-widest flex justify-center items-center gap-1">
+                <i class="far fa-clock text-xs"></i> Quarta-feira: Fechado (Folga)
+            </p>
+            
+            <!-- Linha de Divisão Mobile -->
+            <hr class="border-zinc-900 my-5 max-w-[150px] mx-auto">
+
+            <section class="mt-5 space-y-3.5">
+                <a href="https://bravushamburgueria.gtechdelivery.com.br/loja/pedidos?utm_content=link_in_bio" target="_blank" rel="noopener" class="btn-primary-menu flex items-center justify-between p-4 rounded-xl shadow-lg group">
+                    <div class="flex items-center gap-3.5">
+                        <div class="bg-black/5 p-2 rounded-lg flex items-center justify-center w-9 h-9"><i class="fas fa-utensils text-base text-zinc-900"></i></div>
+                        <div class="text-left">
+                            <h3 class="font-black text-sm tracking-tight text-zinc-900">Ver Cardápio & Fazer Pedido</h3>
+                            <p class="text-[11px] text-zinc-700 font-semibold mt-0.5">Peça direto pelo nosso sistema</p>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right text-[10px] opacity-80 group-hover:translate-x-0.5 transition-transform mr-1 text-zinc-900"></i>
+                </a>
+
+                <a href="https://wa.me/5598970066262" target="_blank" rel="noopener" class="btn-secondary card-shadow flex items-center justify-between p-3.5 rounded-xl group">
+                    <div class="flex items-center gap-3.5">
+                        <div class="bg-zinc-900 p-2 rounded-lg flex items-center justify-center w-9 h-9"><i class="fab fa-whatsapp text-lg text-emerald-500"></i></div>
+                        <div class="text-left">
+                            <h3 class="font-semibold text-sm text-zinc-100 tracking-tight">Fazer Pedido via WhatsApp</h3>
+                            <p class="text-[11px] text-zinc-400 font-normal mt-0.5">Fale com um atendente</p>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right text-[10px] text-zinc-600 group-hover:translate-x-0.5 transition-transform mr-1"></i>
+                </a>
+
+                <a href="https://maps.app.goo.gl/yEtNbbQGsJ2Zzp719" target="_blank" rel="noopener" class="btn-secondary card-shadow flex items-center justify-between p-3.5 rounded-xl group">
+                    <div class="flex items-center gap-3.5">
+                        <div class="bg-zinc-900 p-2 rounded-lg flex items-center justify-center w-9 h-9"><i class="fas fa-map-marker-alt text-base text-zinc-400"></i></div>
+                        <div class="text-left">
+                            <h3 class="font-semibold text-sm text-zinc-100 tracking-tight">Nossa Localização</h3>
+                            <p class="text-[11px] text-zinc-400 font-normal mt-0.5">Veja no Google Maps</p>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right text-[10px] text-zinc-600 group-hover:translate-x-0.5 transition-transform mr-1"></i>
+                </a>
+
+                <a href="https://www.instagram.com/bravushamburgueriaslz/" target="_blank" rel="noopener" class="btn-secondary card-shadow flex items-center justify-between p-3.5 rounded-xl group">
+                    <div class="flex items-center gap-3.5">
+                        <div class="bg-zinc-900 p-2 rounded-lg flex items-center justify-center w-9 h-9"><i class="fab fa-instagram text-base text-zinc-100"></i></div>
+                        <div class="text-left">
+                            <h3 class="font-semibold text-sm text-zinc-100 tracking-tight">Siga no Instagram</h3>
+                            <p class="text-[11px] text-zinc-400 font-normal mt-0.5">Acompanhe os nossos bastidores</p>
+                        </div>
+                    </div>
+                    <i class="fas fa-external-link-alt text-[9px] text-zinc-600 mr-1"></i>
+                </a>
+            </section>
+        </main>
+    </div>
+
+    <!-- VERSÃO DESKTOP -->
+    <div class="hidden md:flex items-center justify-center w-full max-w-4xl mx-auto my-auto p-6">
+        <div class="bg-[#111113] w-full rounded-3xl desktop-card-shadow overflow-hidden flex border border-zinc-900 relative">
+            
+            <div class="w-2/5 p-8 flex flex-col justify-between text-center relative border-r border-zinc-900/60 bg-[#0c0c0e]">
+                <div class="my-auto space-y-5">
+                    <div class="w-32 h-32 bg-white rounded-full p-1.5 mx-auto logo-shadow border border-zinc-800 flex items-center justify-center overflow-hidden">
+                        <img src="/logo.png" alt="Logo Bravu's Hamburgueria" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black text-white tracking-tight">Bravu's Hamburgueria</h1>
+                        <p class="text-[11px] font-bold text-zinc-400 mt-2 tracking-wider uppercase">
+                            🔥 O melhor Burguer da Região
+                        </p>
+                        <!-- Aviso de Folga Desktop -->
+                        <p class="text-[10px] font-bold text-amber-500/90 mt-2 uppercase tracking-widest flex justify-center items-center gap-1">
+                            <i class="far fa-clock text-xs"></i> Quarta-feira: Fechado (Folga)
+                        </p>
+                    </div>
+                    
+                    <!-- Linha de Divisão Desktop -->
+                    <hr class="border-zinc-900 max-w-[120px] mx-auto">
+                </div>
+                
+                <div class="flex justify-center gap-5 mt-4 text-zinc-500">
+                    <a href="https://www.instagram.com/bravushamburgueriaslz/" target="_blank" rel="noopener" class="hover:text-white transition-colors"><i class="fab fa-instagram text-lg"></i></a>
+                    <a href="https://maps.app.goo.gl/yEtNbbQGsJ2Zzp719" target="_blank" rel="noopener" class="hover:text-white transition-colors"><i class="fas fa-map-marker-alt text-lg"></i></a>
+                </div>
+            </div>
+
+            <div class="w-3/5 p-10 flex flex-col justify-center bg-zinc-900/10">
+                <h2 class="text-xs font-bold text-zinc-600 uppercase tracking-widest mb-6">Nossos Canais</h2>
+                
+                <div class="space-y-4">
+                    <a href="https://bravushamburgueria.gtechdelivery.com.br/loja/pedidos?utm_content=link_in_bio" target="_blank" rel="noopener" class="btn-primary-menu flex items-center justify-between p-4 rounded-xl shadow-lg group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-black/5 p-2 rounded-lg flex items-center justify-center w-10 h-10"><i class="fas fa-utensils text-lg text-zinc-900"></i></div>
+                            <div class="text-left">
+                                <h3 class="font-black text-sm tracking-tight text-zinc-900">Acessar Nosso Cardápio Online</h3>
+                                <p class="text-xs text-zinc-700 font-semibold mt-0.5">Consulte os preços e faça seu pedido direto</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right text-xs opacity-80 group-hover:translate-x-1 transition-transform mr-1 text-zinc-900"></i>
+                    </a>
+
+                    <a href="https://wa.me/5598970066262" target="_blank" rel="noopener" class="btn-secondary card-shadow flex items-center justify-between p-4 rounded-xl group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-zinc-900 p-2 rounded-lg flex items-center justify-center w-10 h-10"><i class="fab fa-whatsapp text-xl text-emerald-500"></i></div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-sm text-zinc-100 tracking-tight">Fazer Pedido via WhatsApp</h3>
+                                <p class="text-xs text-zinc-400 font-normal mt-0.5">Clique para iniciar o atendimento direto</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right text-xs text-zinc-600 group-hover:translate-x-1 transition-transform mr-1"></i>
+                    </a>
+
+                    <a href="https://maps.app.goo.gl/yEtNbbQGsJ2Zzp719" target="_blank" rel="noopener" class="btn-secondary card-shadow flex items-center justify-between p-4 rounded-xl group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-zinc-900 p-2 rounded-lg flex items-center justify-center w-10 h-10"><i class="fas fa-map-marker-alt text-lg text-zinc-400"></i></div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-sm text-zinc-100 tracking-tight">Nossa Localização</h3>
+                                <p class="text-xs text-zinc-400 font-normal mt-0.5">Encontre nossa casa no Google Maps</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right text-xs text-zinc-600 group-hover:translate-x-1 transition-transform mr-1"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/bravushamburgueriaslz/" target="_blank" rel="noopener" class="btn-secondary card-shadow flex items-center justify-between p-4 rounded-xl group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-zinc-900 p-2 rounded-lg flex items-center justify-center w-10 h-10"><i class="fab fa-instagram text-lg text-zinc-100"></i></div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-sm text-zinc-100 tracking-tight">Acompanhar no Instagram</h3>
+                                <p class="text-xs text-zinc-400 font-normal mt-0.5">Fique por dentro de promoções diárias</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-external-link-alt text-[10px] text-zinc-600 mr-1"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="w-full pb-6 text-center pt-8">
+        <div class="flex justify-center gap-6 mb-5 md:hidden">
+            <a href="https://www.instagram.com/bravushamburgueriaslz/" target="_blank" rel="noopener" class="text-zinc-500 hover:text-white transition-colors"><i class="fab fa-instagram text-lg"></i></a>
+            <a href="https://maps.app.goo.gl/yEtNbbQGsJ2Zzp719" target="_blank" rel="noopener" class="text-zinc-500 hover:text-white transition-colors"><i class="fas fa-map-marker-alt text-lg"></i></a>
+        </div>
+        
+        <div class="border-t border-zinc-900 pt-5 px-4 max-w-xs mx-auto">
+            <p class="text-[9px] text-zinc-500 uppercase tracking-widest font-bold">
+                Bravu's Hamburgueria © 2026
+            </p>
+            <p class="text-[9px] text-zinc-600 font-semibold mt-1.5 uppercase tracking-wider">
+                Desenvolvido por MenuBairro
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
